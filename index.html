@@ -72,6 +72,8 @@ html:not([data-tema]) .tema{display:none}
 @media (max-width:640px){
   .locandina{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto;background-position:62% 0}
   .logo{justify-self:end}
+  .tema-festival{display:block}
+  .punto{display:none}
 }
 @media print{.tema{display:none}}
 </style>
@@ -84,7 +86,7 @@ html:not([data-tema]) .tema{display:none}
     <p class="dove"><span class="filo">Rione Sanità, Napoli<br><strong><time datetime="2027-10">Ottobre 2027</time></strong></span></p>
   </main>
   <img class="logo" src="assets/logo-festas.png" width="793" height="793" alt="Logo FESTAS: un fiore a forma di atomo sorretto da una mano">
-  <footer><p class="filo">La lava dei Vergini · Il tufo giallo napoletano</p></footer>
+  <footer><p class="filo"><span class="tema-festival">La lava dei Vergini</span><span class="punto"> · </span><span class="tema-festival">Il tufo giallo napoletano</span></p></footer>
 </div>
 <button class="tema" type="button">
   <svg class="luna" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
