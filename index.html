@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FESTAS 2027 Sanità</title>
+<meta name="description" content="FESTAS 2027 Sanità, Festival di Arte &amp; Scienza. Rione Sanità, Napoli, ottobre 2027. La lava dei Vergini · Il tufo giallo napoletano.">
+<link rel="canonical" href="https://festasfestival.github.io/2027/index.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="FESTAS 2027 Sanità">
+<meta property="og:description" content="Festival di Arte &amp; Scienza. Rione Sanità, Napoli, ottobre 2027.">
+<meta property="og:url" content="https://festasfestival.github.io/2027/index.html">
+<meta property="og:image" content="https://festasfestival.github.io/2027/assets/anteprima.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<script>
+/* Tema: link diretto (?tema=chiaro|scuro), poi scelta salvata, poi tema del dispositivo */
+(function () {
+  var t = new URLSearchParams(location.search).get('tema');
+  if (t !== 'chiaro' && t !== 'scuro') { try { t = localStorage.getItem('festas-tema'); } catch (e) {} }
+  if (t !== 'chiaro' && t !== 'scuro') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'scuro' : 'chiaro';
+  document.documentElement.dataset.tema = t;
+})();
+</script>
+<style>
+@font-face{font-family:Roboto;src:url(assets/roboto.woff2) format('woff2');font-weight:100 900;font-display:swap}
+
+:root{color-scheme:light;--fondo:#FAF5EC;--testo:#0B3D63;--ocra:#C8701F;--disco:transparent;--linee:url(assets/linee-chiaro.svg)}
+:root[data-tema=scuro]{color-scheme:dark;--fondo:#0B2E4A;--testo:#F6EEDE;--ocra:#E08A3A;--disco:#FAF5EC;--linee:url(assets/linee-scuro.svg)}
+@media (prefers-color-scheme:dark){
+  :root:not([data-tema]){color-scheme:dark;--fondo:#0B2E4A;--testo:#F6EEDE;--ocra:#E08A3A;--disco:#FAF5EC;--linee:url(assets/linee-scuro.svg)}
+}
+
+*{box-sizing:border-box}
+html{background:var(--fondo)}
+body{margin:0;color:var(--testo);font-family:Roboto,Arial,sans-serif;-webkit-text-size-adjust:100%}
+
+.locandina{
+  --m:clamp(20px,5vw,72px);
+  min-height:100vh;min-height:100svh;padding:var(--m);
+  display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:1fr auto;gap:32px;
+  background:var(--fondo) var(--linee) 50% 38%/cover no-repeat;
+}
+main{align-self:start;max-width:620px}
+h1{margin:0;font-weight:900;font-size:clamp(68px,min(11.5vw,17.5vh),168px);line-height:.94;letter-spacing:-.01em}
+h1 span{display:block}
+.sotto{margin:.7em 0 0;font-size:clamp(22px,2.6vw,36px);line-height:1.2}
+.dove{margin:20px 0 0;padding-top:20px;position:relative;font-size:clamp(18px,1.8vw,25px);line-height:1.35}
+.dove::before{content:"";position:absolute;top:0;left:0;width:min(100%,440px);height:1px;background:currentColor;opacity:.6}
+.filo{display:block;padding-left:14px;border-left:3px solid var(--ocra)}
+.logo{align-self:end;width:clamp(132px,17vw,240px);height:auto;aspect-ratio:1;border-radius:50%;background:var(--disco)}
+footer{grid-column:1/-1;position:relative;padding-top:18px;font-size:clamp(17px,1.7vw,24px);line-height:1.35}
+footer::before{content:"";position:absolute;inset:0 0 auto;height:1px;background:currentColor;opacity:.5}
+footer p{margin:0}
+/* alone del colore di fondo: il testo resta leggibile sopra le linee */
+footer p,.dove{text-shadow:0 0 3px var(--fondo),0 0 3px var(--fondo),0 0 6px var(--fondo),0 0 6px var(--fondo),0 0 10px var(--fondo),0 0 10px var(--fondo)}
+
+.tema{
+  position:absolute;top:16px;right:16px;width:44px;height:44px;padding:0;display:grid;place-items:center;
+  border:1px solid var(--testo);border-radius:50%;background:var(--fondo);color:var(--testo);cursor:pointer;
+}
+.tema:hover{background:var(--testo);color:var(--fondo)}
+.tema:focus-visible{outline:3px solid var(--ocra);outline-offset:3px}
+.tema svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sole{display:none}
+[data-tema=scuro] .sole{display:block}
+[data-tema=scuro] .luna{display:none}
+html:not([data-tema]) .tema{display:none}
+
+@media (max-width:640px){
+  .locandina{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto;background-position:62% 0}
+  .logo{justify-self:end}
+}
+@media print{.tema{display:none}}
+</style>
+</head>
+<body>
+<div class="locandina">
+  <main>
+    <h1><span>FESTAS</span> <span>2027</span> <span>Sanità</span></h1>
+    <p class="sotto">Festival di Arte &amp; Scienza</p>
+    <p class="dove"><span class="filo">Rione Sanità, Napoli<br><strong><time datetime="2027-10">Ottobre 2027</time></strong></span></p>
+  </main>
+  <img class="logo" src="assets/logo-festas.png" width="793" height="793" alt="Logo FESTAS: un fiore a forma di atomo sorretto da una mano">
+  <footer><p class="filo">La lava dei Vergini · Il tufo giallo napoletano</p></footer>
+</div>
+<button class="tema" type="button">
+  <svg class="luna" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+  <svg class="sole" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.5 1.5M17.2 17.2l1.5 1.5M5.3 18.7l1.5-1.5M17.2 6.8l1.5-1.5"/></svg>
+</button>
+<script>
+(function () {
+  var radice = document.documentElement, b = document.querySelector('.tema');
+  function etichetta() {
+    var t = 'Passa alla versione ' + (radice.dataset.tema === 'scuro' ? 'chiara' : 'scura');
+    b.setAttribute('aria-label', t); b.title = t;
+  }
+  b.addEventListener('click', function () {
+    var t = radice.dataset.tema === 'scuro' ? 'chiaro' : 'scuro';
+    radice.dataset.tema = t;
+    try { localStorage.setItem('festas-tema', t); } catch (e) {}
+    /* tiene allineato un eventuale link diretto, cosi la scelta resta al ricaricamento */
+    var u = new URL(location.href);
+    if (u.searchParams.has('tema')) { u.searchParams.set('tema', t); history.replaceState(null, '', u); }
+    etichetta();
+  });
+  etichetta();
+})();
+</script>
+</body>
+</html>
