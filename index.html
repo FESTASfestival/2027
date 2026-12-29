@@ -54,6 +54,9 @@ h1 span{display:block}
 footer{grid-column:1/-1;position:relative;padding-top:18px;font-size:clamp(17px,1.7vw,24px);line-height:1.35}
 footer::before{content:"";position:absolute;inset:0 0 auto;height:1px;background:currentColor;opacity:.5}
 footer p{margin:0}
+footer a{color:inherit;text-decoration:underline;text-decoration-color:var(--ocra);text-decoration-thickness:1px;text-underline-offset:.25em}
+footer a:hover{text-decoration-thickness:3px}
+footer a:focus-visible{outline:3px solid var(--ocra);outline-offset:4px}
 /* alone del colore di fondo: il testo resta leggibile sopra le linee */
 footer p,.dove{text-shadow:0 0 3px var(--fondo),0 0 3px var(--fondo),0 0 6px var(--fondo),0 0 6px var(--fondo),0 0 10px var(--fondo),0 0 10px var(--fondo)}
 
@@ -86,7 +89,7 @@ html:not([data-tema]) .tema{display:none}
     <p class="dove"><span class="filo">Rione Sanità, Napoli<br><strong><time datetime="2027-10">Ottobre 2027</time></strong></span></p>
   </main>
   <img class="logo" src="assets/logo-festas.png" width="793" height="793" alt="Logo FESTAS: un fiore a forma di atomo sorretto da una mano">
-  <footer><p class="filo"><span class="tema-festival">La lava dei Vergini</span><span class="punto"> · </span><span class="tema-festival">Il tufo giallo napoletano</span></p></footer>
+  <footer><p class="filo"><a href="FESTAS-2027-Sanita-descrizione.pdf" target="_blank" rel="noopener" title="Apri la descrizione del festival (PDF)"><span class="tema-festival">La lava dei Vergini</span><span class="punto"> · </span><span class="tema-festival">Il tufo giallo napoletano</span></a></p></footer>
 </div>
 <button class="tema" type="button">
   <svg class="luna" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
